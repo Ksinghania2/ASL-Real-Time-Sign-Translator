@@ -1,0 +1,7 @@
+site_name: ASL Translator
+nav:
+  - Home: index.md
+  - Architecture: architecture.md
+  - Usage: usage.md
+theme:
+  name: material

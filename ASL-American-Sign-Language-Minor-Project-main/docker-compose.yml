@@ -1,0 +1,11 @@
+version: "3.9"
+services:
+  api:
+    build: .
+    command: uvicorn asl_translator.api.server:app --host 0.0.0.0 --port 8000
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./models:/app/models
+    environment:
+      - ASL_MODEL_PATH=/app/models/asl_image_model.keras

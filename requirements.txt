@@ -1,0 +1,18 @@
+# Core dependencies
+# Use the latest compatible versions for the current Python runtime.
+opencv-python>=4.10.0.84
+mediapipe>=0.10.35
+numpy>=1.26.4
+onnxruntime>=1.17.1
+
+# Training dependencies
+scikit-learn>=1.4.2
+joblib>=1.4.0
+skl2onnx>=1.17.0
+
+# Packaging / deployment
+pyinstaller>=6.11.0
+
+# Linting / formatting
+black>=24.4.2
+flake8>=7.1.1

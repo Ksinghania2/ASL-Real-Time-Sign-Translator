@@ -1,0 +1,34 @@
+camera:
+  device_index: 0
+  width: 640
+  height: 480
+  flip_horizontal: true
+roi:
+  box_size: 260
+  x_ratio: 0.55
+  y_ratio: 0.15
+preprocessing:
+  target_size: 64
+  normalize: true
+smoothing:
+  history_window_size: 15
+  confidence_threshold: 92.0
+  min_stable_frames: 8
+speech:
+  rate: 180
+  volume: 1.0
+  enabled: true
+model:
+  path: models/asl_image_model.keras
+  use_mediapipe: true
+training:
+  data_dir: data/raw
+  output_dir: models
+  image_size: 64
+  batch_size: 32
+  epochs: 30
+  learning_rate: 0.001
+  validation_split: 0.2
+  augmentation: true
+  early_stopping_patience: 5
+log_level: INFO
